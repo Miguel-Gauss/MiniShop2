@@ -1,0 +1,42 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  /*background-color: #f8f8f8;*/
+  background-color:  aliceblue;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo a {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  font-size: 1.3rem;
+  
+}
+
+.search-cart {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  padding: 5px 10px;
+  font-size: 15px;
+  margin-right: 10px;
+}
+
+.cart-icon {
+  font-size: 30px;
+  text-decoration: none;
+  color: #444;
+}
